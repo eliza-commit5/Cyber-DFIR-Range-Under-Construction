@@ -98,16 +98,6 @@ Progress is tracked in [`docs/build-log.md`](docs/build-log.md).
 
 ---
 
-## Safety
-
-Containment rules for this range are in [`docs/safety.md`](docs/safety.md). The short version:
-
-- Lab VMs attach to **`vmbr1` only** — never the management bridge
-- No shared folders, clipboard, or USB passthrough while samples are live
-- **No malware samples are stored in this repository.** Hashes and defanged IOCs only.
-
----
-
 ## Repo layout
 
 ```
@@ -116,7 +106,6 @@ Containment rules for this range are in [`docs/safety.md`](docs/safety.md). The 
 ├── docs/
 │   ├── architecture.md   # Host, network, and VM design
 │   ├── build-log.md      # Dated progress notes
-│   └── safety.md         # Containment and handling rules
 ├── configs/
 │   ├── proxmox/          # Network + VM configs (sanitized)
 │   └── sysmon/           # Sysmon config used on Windows VMs
