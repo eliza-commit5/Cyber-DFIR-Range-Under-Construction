@@ -1,4 +1,4 @@
-# 🚧 Malware IR Range — Under Construction 🚧
+# 🚧 Cyber DFIR Range — Under Construction 🚧
 
 > **Status:** Phase 0 — planning & hardware prep. Nothing is deployed yet. Working on securing sufficient hardware or scaling and working with what I currently have.
 > This repo documents the build of a small, isolated enterprise-style range for detonating malware and practicing incident response. Write-ups will land in [`writeups/`](writeups/) as the range comes online.
